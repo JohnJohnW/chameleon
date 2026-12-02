@@ -98,7 +98,7 @@ export default function SherlockTool() {
         <div className="sherlock-search">
           <div className="search-container">
             <div className="sherlock-branding">
-              <img src="/sherlock.png" alt="Sherlock" className="sherlock-logo" />
+              <img src="./sherlock.png" alt="Sherlock" className="sherlock-logo" />
               <h1 className="sherlock-title-text">Sherlock</h1>
             </div>
             <h2>Enter Username to Investigate</h2>
@@ -127,7 +127,7 @@ export default function SherlockTool() {
       {jobId && !hasResults && (
         <div className="sherlock-loading">
           <div className="loading-container">
-            <img src="/sherlock.png" alt="Sherlock" className="loading-logo" />
+            <img src="./sherlock.png" alt="Sherlock" className="loading-logo" />
             <h2>Investigating "{query}"...</h2>
             <p className="loading-message">
               Sherlock is searching across 400+ platforms

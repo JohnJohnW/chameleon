@@ -167,7 +167,7 @@ export default function Holehe() {
         <div className="holehe-search">
           <div className="search-container">
             <div className="holehe-branding">
-              <img src="/holehe.svg" alt="Holehe" className="holehe-logo" />
+              <img src="./holehe.svg" alt="Holehe" className="holehe-logo" />
               <h1 className="holehe-title-text">Holehe</h1>
             </div>
             <h2>Enter Email to Investigate</h2>
@@ -197,7 +197,7 @@ export default function Holehe() {
       {jobId && !hasResults && (
         <div className="holehe-loading">
           <div className="loading-container">
-            <img src="/holehe.svg" alt="Holehe" className="loading-logo" />
+            <img src="./holehe.svg" alt="Holehe" className="loading-logo" />
             <h2>Checking Email Registration...</h2>
             <p className="loading-message">
               Checking 120+ websites to see where this email is registered.

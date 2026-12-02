@@ -159,7 +159,7 @@ export default function Maigret() {
       {!jobId && (
         <div className="maigret-search">
           <div className="maigret-branding">
-            <img src="/maigret.png" alt="Maigret" className="maigret-logo" />
+            <img src="./maigret.png" alt="Maigret" className="maigret-logo" />
             <h1 className="maigret-title-text">Maigret</h1>
           </div>
           <h2>Enter Username to Investigate</h2>
@@ -186,7 +186,7 @@ export default function Maigret() {
       {jobId && !hasResults && (
         <div className="maigret-loading">
           <div className="loading-container">
-            <img src="/maigret.png" alt="Maigret" className="loading-logo" />
+            <img src="./maigret.png" alt="Maigret" className="loading-logo" />
             <h2>Searching for Username...</h2>
             <p className="loading-message">
               Checking 2000+ websites. This may take several minutes.
