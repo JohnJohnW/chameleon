@@ -17,7 +17,7 @@ const tools: Tool[] = [
     id: 'maigret',
     name: 'Maigret',
     description: 'Collect a dossier on a person by username only',
-    icon: '/maigret.png',
+    icon: './maigret.png',
     route: '/maigret',
     color: '#3b82f6'
   },
@@ -25,7 +25,7 @@ const tools: Tool[] = [
     id: 'exiftool',
     name: 'ExifTool',
     description: 'Extract metadata from images and files',
-    icon: '/exiftool.svg',
+    icon: './exiftool.svg',
     route: '/exiftool',
     color: '#f59e0b'
   },
@@ -33,7 +33,7 @@ const tools: Tool[] = [
     id: 'theharvester',
     name: 'TheHarvester',
     description: 'Discover emails, subdomains, and hosts from public sources',
-    icon: '/theharvester.svg',
+    icon: './theharvester.svg',
     route: '/theharvester',
     color: '#06b6d4'
   },
@@ -41,7 +41,7 @@ const tools: Tool[] = [
     id: 'whois',
     name: 'WHOIS',
     description: 'Find domain ownership, registration dates, and registrar info',
-    icon: '/whois.png',
+    icon: './whois.png',
     route: '/whois',
     color: '#f97316'
   },
@@ -49,7 +49,7 @@ const tools: Tool[] = [
     id: 'ollama',
     name: 'Ollama',
     description: 'Local AI model for analyzing text and images in investigations',
-    icon: '/ollama.png',
+    icon: './ollama.png',
     route: '/ollama',
     color: '#a855f7'
   },
@@ -57,7 +57,7 @@ const tools: Tool[] = [
     id: 'holehe',
     name: 'Holehe',
     description: 'Check if an email is attached to an account on +120 websites',
-    icon: '/holehe.svg',
+    icon: './holehe.svg',
     route: '/holehe',
     color: '#8b5cf6'
   },
@@ -65,7 +65,7 @@ const tools: Tool[] = [
     id: 'reverse-image',
     name: 'Reverse Image Search',
     description: 'Search for images across Google, Bing, Yandex, and TinEye',
-    icon: '/chameleon.png',
+    icon: './chameleon.png',
     route: '/reverse-image',
     color: '#10b981'
   },
@@ -73,7 +73,7 @@ const tools: Tool[] = [
     id: 'geolocation',
     name: 'Geolocation',
     description: 'Find location information from IP addresses or coordinates',
-    icon: '/chameleon.png',
+    icon: './chameleon.png',
     route: '/geolocation',
     color: '#f43f5e'
   }
@@ -136,7 +136,7 @@ export default function Home() {
 
       {/* Header */}
       <div className="console-header">
-        <img src="/chameleon.png" alt="Chameleon" className="console-logo" />
+        <img src="./chameleon.png" alt="Chameleon" className="console-logo" />
         <h1 className="console-title">Chameleon</h1>
         <p className="console-subtitle">Select a tool to begin investigation</p>
       </div>

@@ -190,7 +190,7 @@ export default function TheHarvester() {
         <div className="harvester-search">
           <div className="search-container">
             <div className="harvester-branding">
-              <img src="/theharvester.svg" alt="theHarvester" className="harvester-logo" />
+              <img src="./theharvester.svg" alt="theHarvester" className="harvester-logo" />
               <h1 className="harvester-title-text">theHarvester</h1>
             </div>
             <h2>Enter Domain to Investigate</h2>
@@ -247,7 +247,7 @@ export default function TheHarvester() {
       {jobId && !hasResults && (
         <div className="harvester-loading">
           <div className="loading-container">
-            <img src="/theharvester.svg" alt="theHarvester" className="loading-logo" />
+            <img src="./theharvester.svg" alt="theHarvester" className="loading-logo" />
             <h2>Harvesting data for "{query}"...</h2>
             <p className="loading-message">
               Searching public sources for information

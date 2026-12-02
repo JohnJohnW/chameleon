@@ -419,7 +419,7 @@ export default function ExifTool() {
         <div className="exiftool-upload">
           <div className="upload-container">
             <div className="exiftool-branding">
-              <img src="/exiftool.svg" alt="ExifTool" className="exiftool-logo" />
+              <img src="./exiftool.svg" alt="ExifTool" className="exiftool-logo" />
               <h1 className="exiftool-title-text">ExifTool</h1>
             </div>
             <h2>Upload File to Analyze Metadata</h2>
@@ -501,7 +501,7 @@ export default function ExifTool() {
       {isProcessing && (
         <div className="exiftool-processing">
           <div className="processing-container">
-            <img src="/exiftool.svg" alt="ExifTool" className="processing-logo" />
+            <img src="./exiftool.svg" alt="ExifTool" className="processing-logo" />
             <h2>
               {mode === 'batch' ? 'Analyzing Multiple Files...' : 
                mode === 'compare' ? 'Comparing Files...' :

@@ -11,7 +11,7 @@
 // src/main.tsx
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 import Splash from './Splash'
 import Home from './routes/Home'
 import ExifTool from './routes/ExifTool'
@@ -26,7 +26,8 @@ import './index.css'   // keep your global styles
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <BrowserRouter>
+    {/* Hash routing, because the packaged app loads index.html from disk */}
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/home" element={<Home />} />
@@ -43,6 +44,6 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         <Route path="/scan" element={<Navigate to="/maigret" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   </React.StrictMode>,
 )

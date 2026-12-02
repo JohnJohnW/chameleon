@@ -115,7 +115,7 @@ export default function Splash() {
         </div>
       ) : (
         <div className={`splash-content${reenter ? ' reenter' : ''}${leavingHome ? ' leaving' : ''}`}>
-          <img className="splash-logo" src="/chameleon.png" alt="Logo" />
+          <img className="splash-logo" src="./chameleon.png" alt="Logo" />
           <h1 className="splash-title">find yourself before others do</h1>
           <div className="input-wrap">
             <div
