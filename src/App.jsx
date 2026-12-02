@@ -90,7 +90,7 @@ export default function App() {
         // Fire the scan (no alert path because q is non-empty)
         startScan(q);
       }
-    } catch (_) {
+    } catch {
       // ignore URL parsing errors
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

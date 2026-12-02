@@ -2,7 +2,6 @@
 const { app, BrowserWindow } = require('electron');
 const path = require('path');
 const { spawn } = require('child_process');
-const fs = require('fs');
 
 let mainWindow;
 let pythonProcess;
@@ -96,7 +95,7 @@ async function waitForBackend() {
       });
       console.log('[Electron] Backend is ready!');
       return true;
-    } catch (err) {
+    } catch {
       if (i < maxAttempts - 1) {
         await new Promise(resolve => setTimeout(resolve, delay));
       }
